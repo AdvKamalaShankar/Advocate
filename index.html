@@ -1444,7 +1444,7 @@
                 let sentSuccessfully = false;
 
                 try {
-                    const response = await fetch("https://formsubmit.co/ajax/" + encodeURIComponent(CHAMBER_CONFIG.formSubmitRecipient), {
+                    const response = await fetch("https://formsubmit.co/ajax/" + CHAMBER_CONFIG.formSubmitRecipient, {
                         method: "POST",
                         headers: {
                             "Content-Type": "application/json",
